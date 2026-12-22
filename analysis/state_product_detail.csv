@@ -1,0 +1,595 @@
+State,Category,Sub-Category,sales,profit,distinct_orders,quantity,line_count,avg_delivery_days,margin,status
+Ohio,Technology,Machines,5448.26200000,-7725.16730000,4,22,4,4.00000000,-1.41791406,Review loss
+Texas,Office Supplies,Binders,10609.60600000,-7659.81940000,64,357,81,4.18518519,-0.72197020,Review loss
+Illinois,Office Supplies,Binders,7157.46000000,-6051.97820000,45,201,48,4.22916667,-0.84554831,Review loss
+Colorado,Technology,Machines,3283.69500000,-4338.26000000,2,11,2,3.50000000,-1.32115193,Review loss
+North Carolina,Technology,Machines,3718.68000000,-3867.81840000,2,6,2,1.00000000,-1.04010520,Review loss
+Pennsylvania,Office Supplies,Binders,8080.13000000,-3540.06150000,47,199,57,3.98245614,-0.43811937,Review loss
+Texas,Office Supplies,Appliances,3791.86800000,-3129.74490000,28,100,30,3.80000000,-0.82538340,Review loss
+Pennsylvania,Technology,Phones,16346.72800000,-2867.04780000,39,151,42,4.45238095,-0.17538970,Review loss
+Illinois,Furniture,Tables,4315.10500000,-2686.18430000,11,37,12,5.00000000,-0.62250729,Review loss
+Tennessee,Furniture,Tables,5541.76600000,-2515.54830000,7,31,7,4.28571429,-0.45392539,Review loss
+Texas,Furniture,Furnishings,6936.94400000,-2509.66400000,44,173,47,4.02127660,-0.36178236,Review loss
+Arizona,Furniture,Tables,3882.27000000,-2031.59700000,7,32,7,5.71428571,-0.52330132,Review loss
+North Carolina,Office Supplies,Binders,3431.52100000,-1794.22800000,21,120,23,4.30434783,-0.52286668,Review loss
+New York,Furniture,Tables,5340.88000000,-1791.78080000,14,37,14,3.78571429,-0.33548419,Review loss
+Florida,Furniture,Tables,3405.36500000,-1765.69990000,6,33,7,5.00000000,-0.51850533,Review loss
+Illinois,Furniture,Furnishings,7106.42000000,-1755.47780000,29,108,35,3.94285714,-0.24702703,Review loss
+Pennsylvania,Furniture,Tables,2992.41400000,-1550.89380000,9,42,9,4.33333333,-0.51827515,Review loss
+Pennsylvania,Furniture,Chairs,13948.83000000,-1529.64400000,24,99,25,3.96000000,-0.10966110,Review loss
+North Carolina,Furniture,Tables,4525.05200000,-1522.68010000,6,30,6,3.00000000,-0.33650002,Review loss
+Texas,Furniture,Bookcases,8906.27520000,-1464.64080000,17,68,17,3.88235294,-0.16445043,Review loss
+Tennessee,Office Supplies,Binders,2743.64400000,-1457.68530000,14,65,18,4.05555556,-0.53129535,Review loss
+Texas,Furniture,Chairs,11503.22500000,-1358.32170000,29,124,31,3.90322581,-0.11808182,Review loss
+Ohio,Technology,Phones,8258.70800000,-1268.08990000,25,112,26,3.34615385,-0.15354580,Review loss
+Pennsylvania,Office Supplies,Supplies,5960.22400000,-1248.60090000,7,22,7,3.71428571,-0.20948892,Review loss
+Texas,Furniture,Tables,8212.55800000,-1232.36230000,17,71,17,3.47058824,-0.15005828,Review loss
+Colorado,Furniture,Bookcases,1174.12500000,-1230.58310000,6,24,6,3.16666667,-1.04808525,Review loss
+Pennsylvania,Technology,Machines,1154.84600000,-1149.75910000,3,9,4,1.00000000,-0.99559517,Review loss
+Ohio,Furniture,Tables,4305.05400000,-1087.50590000,9,25,9,3.44444444,-0.25261144,Review loss
+Arizona,Technology,Machines,1048.94900000,-930.94100000,3,9,3,4.33333333,-0.88749882,Review loss
+Ohio,Office Supplies,Binders,5235.89700000,-901.13090000,41,173,45,3.66666667,-0.17210631,Review loss
+Illinois,Office Supplies,Appliances,728.17200000,-862.97720000,9,36,9,4.66666667,-1.18512824,Review loss
+Illinois,Furniture,Chairs,10024.61400000,-838.38630000,24,88,24,3.87500000,-0.08363278,Review loss
+Texas,Office Supplies,Supplies,5357.05600000,-818.85260000,11,35,12,4.83333333,-0.15285496,Review loss
+Pennsylvania,Office Supplies,Storage,6079.41600000,-712.24460000,24,84,26,3.76923077,-0.11715675,Review loss
+Oregon,Furniture,Tables,1136.87000000,-689.39330000,3,13,3,4.66666667,-0.60639589,Review loss
+Florida,Office Supplies,Binders,2341.48300000,-599.18560000,32,145,36,4.19444444,-0.25590004,Review loss
+Ohio,Furniture,Bookcases,845.37500000,-522.80280000,4,15,4,3.50000000,-0.61842709,Review loss
+Oregon,Furniture,Bookcases,364.35200000,-512.95520000,2,8,2,6.00000000,-1.40785614,Review loss
+Colorado,Furniture,Tables,727.45000000,-465.56800000,1,5,1,4.00000000,-0.64000000,Review loss
+Massachusetts,Furniture,Tables,2355.63000000,-376.43430000,4,13,4,4.75000000,-0.15980196,Review loss
+Arizona,Furniture,Bookcases,233.97900000,-356.96430000,1,7,1,2.00000000,-1.52562538,Review loss
+Texas,Office Supplies,Storage,12147.59200000,-333.42190000,50,183,53,3.94339623,-0.02744757,Review loss
+Ohio,Furniture,Chairs,6566.81800000,-311.50240000,11,48,13,3.53846154,-0.04743582,Review loss
+Arizona,Office Supplies,Binders,1493.02200000,-309.50390000,18,85,20,4.20000000,-0.20730029,Review loss
+Pennsylvania,Furniture,Bookcases,631.52000000,-294.43360000,4,14,4,3.00000000,-0.46623005,Review loss
+Colorado,Office Supplies,Supplies,1483.81600000,-293.89660000,2,9,2,5.00000000,-0.19806809,Review loss
+Tennessee,Technology,Machines,756.47500000,-274.40950000,2,3,2,4.00000000,-0.36274761,Review loss
+Colorado,Office Supplies,Binders,1295.70800000,-252.94230000,14,82,20,3.95000000,-0.19521551,Review loss
+Oregon,Technology,Machines,179.99100000,-251.98740000,1,3,1,2.00000000,-1.40000000,Review loss
+California,Furniture,Tables,29182.80000000,-226.92830000,44,180,45,3.57777778,-0.00777610,Review loss
+Colorado,Office Supplies,Storage,3413.33600000,-214.21760000,10,44,11,4.09090909,-0.06275901,Review loss
+Florida,Office Supplies,Supplies,1239.33600000,-199.43270000,4,15,4,4.25000000,-0.16091899,Review loss
+Oregon,Office Supplies,Binders,626.54500000,-176.90110000,11,57,11,4.27272727,-0.28234381,Review loss
+Illinois,Furniture,Bookcases,1399.66200000,-168.69360000,4,17,4,2.00000000,-0.12052453,Review loss
+Tennessee,Office Supplies,Storage,3108.34400000,-162.71410000,9,32,9,4.11111111,-0.05234752,Review loss
+Florida,Furniture,Chairs,6285.51200000,-150.91600000,11,36,11,4.18181818,-0.02401014,Review loss
+Florida,Technology,Machines,1395.17500000,-146.52750000,3,5,3,3.33333333,-0.10502446,Review loss
+Rhode Island,Furniture,Tables,920.64000000,-141.33600000,1,7,2,1.00000000,-0.15351929,Review loss
+Texas,Technology,Machines,2719.53400000,-135.77820000,4,12,4,5.00000000,-0.04992701,Review loss
+Ohio,Office Supplies,Storage,8173.24000000,-98.70940000,23,88,27,2.74074074,-0.01207714,Review loss
+North Carolina,Furniture,Bookcases,1027.05600000,-97.97800000,4,19,4,4.75000000,-0.09539694,Review loss
+North Carolina,Office Supplies,Storage,3407.92000000,-92.91400000,11,43,12,3.91666667,-0.02726414,Review loss
+Ohio,Office Supplies,Supplies,468.54400000,-82.31940000,4,11,4,2.75000000,-0.17569193,Review loss
+Florida,Furniture,Bookcases,2010.32800000,-77.80180000,5,17,5,4.80000000,-0.03870105,Review loss
+West Virginia,Furniture,Tables,699.34400000,-76.95360000,1,3,1,0.00000000,-0.11003683,Review loss
+Maryland,Furniture,Tables,789.80300000,-71.11700000,2,5,2,3.00000000,-0.09004397,Review loss
+Illinois,Office Supplies,Storage,5324.12000000,-55.22870000,20,65,20,4.40000000,-0.01037330,Review loss
+Arizona,Office Supplies,Storage,1801.85600000,-52.07430000,11,40,12,4.25000000,-0.02890037,Review loss
+New Jersey,Furniture,Tables,418.29200000,-51.29060000,2,4,2,4.50000000,-0.12261913,Review loss
+Delaware,Furniture,Tables,341.44300000,-48.78390000,1,3,1,4.00000000,-0.14287568,Review loss
+Arizona,Office Supplies,Supplies,219.17600000,-30.53300000,2,7,2,6.00000000,-0.13930814,Review loss
+North Carolina,Office Supplies,Supplies,298.93600000,-28.32950000,5,15,5,4.40000000,-0.09476778,Review loss
+Oregon,Furniture,Chairs,2080.95200000,-28.03560000,5,18,6,2.83333333,-0.01347249,Review loss
+Connecticut,Furniture,Tables,181.79700000,-15.58260000,1,1,1,0.00000000,-0.08571429,Review loss
+Tennessee,Furniture,Bookcases,415.13600000,-14.51760000,1,4,1,4.00000000,-0.03497071,Review loss
+Oregon,Office Supplies,Fasteners,123.30400000,-2.11950000,1,3,1,7.00000000,-0.01718922,Review loss
+Tennessee,Office Supplies,Supplies,101.83200000,-1.98720000,1,3,1,5.00000000,-0.01951449,Review loss
+Indiana,Office Supplies,Fasteners,121.52000000,0.10080000,1,2,1,6.00000000,0.00082949,Monitor
+Michigan,Office Supplies,Supplies,88.36000000,0.17440000,1,2,1,2.00000000,0.00197374,Monitor
+Georgia,Office Supplies,Fasteners,108.12000000,0.30240000,2,8,2,3.00000000,0.00279689,Monitor
+Wisconsin,Office Supplies,Fasteners,1.81000000,0.65160000,1,1,1,0.00000000,0.36000000,Monitor
+Rhode Island,Office Supplies,Appliances,97.22000000,0.66600000,1,1,1,1.00000000,0.00685044,Monitor
+Mississippi,Technology,Phones,161.97000000,0.77940000,1,3,1,5.00000000,0.00481200,Monitor
+Oregon,Office Supplies,Supplies,246.86400000,0.91780000,3,15,3,4.33333333,0.00371784,Monitor
+Vermont,Office Supplies,Envelopes,109.04000000,0.95880000,1,1,1,4.00000000,0.00879310,Monitor
+New Mexico,Office Supplies,Art,389.17000000,1.08420000,1,3,1,4.00000000,0.00278593,Monitor
+Alabama,Office Supplies,Fasteners,435.62000000,1.19460000,1,2,1,4.00000000,0.00274230,Monitor
+Colorado,Office Supplies,Fasteners,3455.96600000,1.85580000,3,9,3,4.33333333,0.00053698,Monitor
+Minnesota,Technology,Phones,114.95000000,2.29900000,1,5,1,4.00000000,0.02000000,Monitor
+Oregon,Office Supplies,Storage,130.68000000,2.35500000,1,3,1,5.00000000,0.01802112,Monitor
+Kentucky,Office Supplies,Envelopes,110.32000000,2.60680000,1,2,1,3.00000000,0.02362944,Monitor
+Vermont,Office Supplies,Art,8.04000000,2.73360000,1,6,1,4.00000000,0.34000000,Monitor
+Alabama,Furniture,Furnishings,117.16000000,3.45440000,1,2,1,4.00000000,0.02948447,Monitor
+North Dakota,Office Supplies,Fasteners,95.41000000,3.48270000,1,3,1,2.00000000,0.03650246,Monitor
+Iowa,Office Supplies,Envelopes,252.28000000,3.49440000,1,1,1,3.00000000,0.01385128,Monitor
+Iowa,Office Supplies,Storage,140.48000000,3.50480000,1,1,1,2.00000000,0.02494875,Monitor
+Colorado,Office Supplies,Art,86.67200000,3.54960000,2,8,2,2.00000000,0.04095440,Monitor
+New Mexico,Office Supplies,Supplies,135.68000000,4.33680000,1,2,1,5.00000000,0.03196344,Monitor
+District of Columbia,Office Supplies,Binders,9.64000000,4.43440000,1,2,1,6.00000000,0.46000000,Monitor
+Louisiana,Office Supplies,Appliances,17.34000000,4.68180000,1,2,1,0.00000000,0.27000000,Monitor
+New York,Furniture,Bookcases,6044.28800000,4.79360000,18,47,18,3.72222222,0.00079308,Monitor
+South Carolina,Office Supplies,Envelopes,10.20000000,4.79400000,1,5,1,4.00000000,0.47000000,Monitor
+Nebraska,Office Supplies,Art,19.46000000,5.05960000,1,7,1,4.00000000,0.26000000,Monitor
+Nebraska,Office Supplies,Supplies,16.90000000,5.07000000,1,2,1,5.00000000,0.30000000,Monitor
+Connecticut,Office Supplies,Envelopes,403.86000000,5.10420000,1,3,1,0.00000000,0.01263854,Monitor
+Louisiana,Office Supplies,Labels,121.07000000,5.20290000,1,3,1,1.00000000,0.04297431,Monitor
+Montana,Office Supplies,Paper,118.96000000,5.38200000,1,2,1,5.00000000,0.04524210,Monitor
+Mississippi,Office Supplies,Fasteners,161.02000000,5.48940000,2,7,2,5.50000000,0.03409142,Monitor
+South Carolina,Office Supplies,Art,22.32000000,5.58000000,1,3,1,4.00000000,0.25000000,Monitor
+Tennessee,Office Supplies,Labels,312.52000000,5.74000000,4,6,4,4.25000000,0.01836682,Monitor
+Wisconsin,Office Supplies,Supplies,109.81000000,5.88870000,1,3,1,4.00000000,0.05362626,Monitor
+North Carolina,Office Supplies,Fasteners,140.93600000,5.91750000,1,3,1,4.00000000,0.04198714,Monitor
+Colorado,Office Supplies,Labels,132.96000000,5.98320000,2,5,2,2.00000000,0.04500000,Monitor
+Minnesota,Furniture,Furnishings,18.84000000,6.02880000,1,3,1,4.00000000,0.32000000,Monitor
+Oklahoma,Office Supplies,Supplies,21.96000000,6.14880000,1,2,1,5.00000000,0.28000000,Monitor
+Wisconsin,Office Supplies,Art,23.30000000,6.44820000,2,8,3,5.00000000,0.27674678,Monitor
+Maryland,Office Supplies,Supplies,144.02000000,6.50520000,1,3,1,7.00000000,0.04516873,Monitor
+South Dakota,Office Supplies,Supplies,107.50000000,6.63000000,1,3,1,3.00000000,0.06167442,Monitor
+Illinois,Office Supplies,Supplies,257.59200000,6.82830000,3,10,3,5.00000000,0.02650820,Monitor
+Massachusetts,Office Supplies,Supplies,467.07000000,6.85900000,2,5,2,3.00000000,0.01468516,Monitor
+Alabama,Office Supplies,Labels,90.94000000,6.87240000,1,3,1,4.00000000,0.07557071,Monitor
+New Hampshire,Office Supplies,Fasteners,141.82000000,6.96540000,1,6,1,2.00000000,0.04911437,Monitor
+Utah,Office Supplies,Labels,123.40000000,7.05600000,1,5,1,4.00000000,0.05717990,Monitor
+Nebraska,Office Supplies,Labels,14.40000000,7.05600000,1,5,1,5.00000000,0.49000000,Monitor
+New Hampshire,Office Supplies,Supplies,27.93000000,8.09970000,1,3,1,5.00000000,0.29000000,Monitor
+Michigan,Office Supplies,Envelopes,89.48000000,8.21560000,1,2,1,6.00000000,0.09181493,Monitor
+Louisiana,Technology,Phones,125.16000000,8.45640000,1,3,1,4.00000000,0.06756472,Monitor
+New Mexico,Office Supplies,Labels,146.45000000,8.67150000,1,5,1,4.00000000,0.05921133,Monitor
+Kansas,Office Supplies,Labels,18.90000000,8.69400000,1,3,1,4.00000000,0.46000000,Monitor
+Tennessee,Office Supplies,Fasteners,121.32000000,9.12000000,1,5,1,5.00000000,0.07517310,Monitor
+Kansas,Office Supplies,Fasteners,134.24000000,9.12000000,1,3,1,4.00000000,0.06793802,Monitor
+Alabama,Office Supplies,Supplies,517.24000000,9.54480000,1,4,1,2.00000000,0.01845333,Monitor
+Oregon,Office Supplies,Appliances,222.34400000,9.55500000,2,3,2,6.00000000,0.04297395,Monitor
+Georgia,Office Supplies,Supplies,172.52000000,10.15040000,2,4,2,4.00000000,0.05883608,Monitor
+New Jersey,Office Supplies,Labels,298.89000000,10.17450000,3,5,3,4.66666667,0.03404095,Monitor
+Nebraska,Office Supplies,Fasteners,151.60000000,10.18300000,2,10,2,4.00000000,0.06717018,Monitor
+Oregon,Office Supplies,Envelopes,27.79200000,10.42200000,1,3,1,2.00000000,0.37500000,Monitor
+Louisiana,Furniture,Furnishings,1147.41000000,10.43580000,2,8,2,2.50000000,0.00909509,Monitor
+Utah,Furniture,Furnishings,129.16000000,10.56720000,1,2,1,1.00000000,0.08181480,Monitor
+Minnesota,Office Supplies,Supplies,164.24000000,10.79960000,1,4,1,7.00000000,0.06575499,Monitor
+Kentucky,Office Supplies,Supplies,259.82000000,11.29080000,2,4,2,2.50000000,0.04345624,Monitor
+Delaware,Office Supplies,Labels,24.39000000,11.40840000,2,6,2,6.00000000,0.46774908,Monitor
+New Hampshire,Office Supplies,Labels,115.64000000,11.82720000,1,8,1,6.00000000,0.10227603,Monitor
+Utah,Office Supplies,Supplies,44.40000000,12.43200000,1,5,1,6.00000000,0.28000000,Monitor
+Arizona,Office Supplies,Fasteners,101.93600000,12.58470000,2,8,2,6.00000000,0.12345687,Monitor
+North Dakota,Office Supplies,Binders,296.90000000,12.69100000,1,5,1,5.00000000,0.04274503,Monitor
+District of Columbia,Office Supplies,Art,33.92000000,13.22880000,1,8,1,5.00000000,0.39000000,Monitor
+New Mexico,Office Supplies,Envelopes,28.40000000,13.34800000,1,5,1,4.00000000,0.47000000,Monitor
+Arizona,Office Supplies,Art,437.96800000,13.37220000,6,19,7,2.85714286,0.03053237,Monitor
+Massachusetts,Office Supplies,Fasteners,424.96000000,13.37760000,2,10,2,4.50000000,0.03147967,Monitor
+Arkansas,Office Supplies,Fasteners,30.00000000,14.40000000,1,6,1,7.00000000,0.48000000,Monitor
+Minnesota,Office Supplies,Envelopes,218.56000000,14.97440000,2,4,2,5.00000000,0.06851391,Monitor
+New Jersey,Office Supplies,Fasteners,549.12000000,15.11080000,5,20,5,3.80000000,0.02751821,Monitor
+Arkansas,Office Supplies,Art,209.71000000,15.28330000,4,17,4,4.50000000,0.07287826,Monitor
+Kansas,Technology,Accessories,34.95000000,15.37800000,1,5,1,3.00000000,0.44000000,Monitor
+Connecticut,Office Supplies,Labels,247.43000000,15.69680000,3,9,3,2.33333333,0.06343936,Monitor
+Pennsylvania,Office Supplies,Fasteners,296.71200000,16.33980000,9,45,9,4.33333333,0.05506956,Monitor
+South Dakota,Office Supplies,Labels,273.85000000,16.37950000,2,9,2,5.50000000,0.05981194,Monitor
+Kentucky,Office Supplies,Art,500.59000000,17.26240000,3,8,4,4.25000000,0.03448411,Monitor
+Oklahoma,Office Supplies,Art,1201.39000000,17.39680000,3,9,3,4.66666667,0.01448056,Monitor
+New Hampshire,Office Supplies,Storage,109.40000000,17.52400000,1,5,1,4.00000000,0.16018282,Monitor
+Nevada,Office Supplies,Paper,35.88000000,17.58120000,1,6,1,5.00000000,0.49000000,Monitor
+Idaho,Furniture,Furnishings,248.96000000,17.63720000,2,6,2,3.50000000,0.07084351,Monitor
+South Carolina,Technology,Accessories,75.98000000,18.23520000,1,2,1,4.00000000,0.24000000,Monitor
+Kentucky,Office Supplies,Labels,255.37000000,18.25020000,3,11,3,3.66666667,0.07146572,Monitor
+Minnesota,Office Supplies,Art,410.34000000,18.35160000,4,23,4,5.25000000,0.04472291,Monitor
+Louisiana,Office Supplies,Paper,151.88000000,18.66240000,2,6,2,3.00000000,0.12287595,Monitor
+Nevada,Office Supplies,Appliances,158.90000000,18.82100000,1,5,1,6.00000000,0.11844556,Monitor
+Virginia,Office Supplies,Fasteners,256.16000000,19.06240000,3,12,3,5.33333333,0.07441599,Monitor
+Iowa,Furniture,Furnishings,268.49000000,19.14570000,2,10,2,4.00000000,0.07130880,Monitor
+Minnesota,Office Supplies,Fasteners,268.90000000,19.32800000,2,9,2,3.50000000,0.07187802,Monitor
+Nevada,Technology,Accessories,58.58000000,19.33140000,1,2,1,3.00000000,0.33000000,Monitor
+Arizona,Office Supplies,Envelopes,985.56000000,19.77800000,2,10,2,5.00000000,0.02006778,Monitor
+Idaho,Office Supplies,Binders,416.76800000,20.16520000,3,10,3,4.33333333,0.04838471,Monitor
+Oregon,Office Supplies,Art,485.23200000,20.88430000,5,17,5,4.80000000,0.04303982,Monitor
+Missouri,Office Supplies,Envelopes,134.96000000,21.13120000,2,7,2,3.50000000,0.15657380,Monitor
+Louisiana,Office Supplies,Art,73.20000000,21.22800000,1,5,1,1.00000000,0.29000000,Monitor
+Kentucky,Office Supplies,Fasteners,154.94000000,21.53660000,3,11,3,2.33333333,0.13899961,Monitor
+Iowa,Office Supplies,Fasteners,133.92000000,21.58240000,1,4,1,5.00000000,0.16115890,Monitor
+Florida,Technology,Accessories,2434.84800000,22.02020000,11,31,12,4.08333333,0.00904377,Monitor
+Idaho,Technology,Phones,342.37600000,22.67820000,1,3,1,2.00000000,0.06623770,Monitor
+Colorado,Office Supplies,Envelopes,539.06400000,22.82880000,4,15,4,2.50000000,0.04234896,Monitor
+Kansas,Office Supplies,Appliances,81.96000000,22.94880000,1,2,1,4.00000000,0.28000000,Monitor
+Michigan,Office Supplies,Labels,171.77000000,23.88960000,2,16,2,2.00000000,0.13907900,Monitor
+Kansas,Furniture,Furnishings,70.56000000,23.99040000,1,6,1,4.00000000,0.34000000,Monitor
+Utah,Office Supplies,Art,312.65000000,24.61630000,3,5,3,3.33333333,0.07873437,Monitor
+Nevada,Office Supplies,Supplies,86.20000000,24.99800000,1,5,1,7.00000000,0.29000000,Monitor
+Illinois,Office Supplies,Fasteners,428.52000000,25.12440000,7,23,7,3.85714286,0.05863064,Monitor
+Florida,Office Supplies,Envelopes,797.77600000,25.46650000,4,9,4,2.50000000,0.03192187,Monitor
+South Carolina,Furniture,Furnishings,531.71000000,26.03190000,2,5,2,3.50000000,0.04895883,Monitor
+Arizona,Office Supplies,Appliances,266.33600000,26.65080000,3,9,3,5.66666667,0.10006458,Monitor
+Idaho,Office Supplies,Paper,138.58000000,26.85480000,2,5,2,3.50000000,0.19378554,Monitor
+Connecticut,Office Supplies,Supplies,230.22000000,27.02590000,3,12,3,1.33333333,0.11739163,Monitor
+South Dakota,Furniture,Chairs,218.94000000,27.44100000,1,3,1,5.00000000,0.12533571,Monitor
+Idaho,Office Supplies,Storage,515.15000000,28.62900000,1,5,1,2.00000000,0.05557410,Monitor
+Ohio,Office Supplies,Labels,514.79200000,28.77920000,8,31,8,3.37500000,0.05590452,Monitor
+Oklahoma,Office Supplies,Paper,62.40000000,29.63520000,4,10,4,5.75000000,0.47492308,Monitor
+Georgia,Office Supplies,Labels,356.57000000,30.41310000,4,13,4,2.75000000,0.08529349,Monitor
+Nevada,Office Supplies,Art,116.86000000,31.07520000,2,5,2,5.50000000,0.26591819,Monitor
+Oklahoma,Office Supplies,Labels,64.24000000,31.18520000,2,15,3,5.33333333,0.48544832,Monitor
+Florida,Office Supplies,Art,1387.08000000,31.93000000,14,40,14,4.42857143,0.02301958,Monitor
+Arkansas,Office Supplies,Storage,1044.00000000,32.08960000,1,8,2,5.00000000,0.03073716,Monitor
+New Jersey,Office Supplies,Supplies,529.43000000,32.67470000,3,10,3,4.33333333,0.06171675,Monitor
+Illinois,Technology,Machines,2599.86500000,32.72850000,3,8,3,2.66666667,0.01258854,Monitor
+District of Columbia,Furniture,Furnishings,206.05000000,33.20100000,2,5,2,5.50000000,0.16113079,Monitor
+South Carolina,Furniture,Chairs,323.96000000,33.21560000,1,2,1,2.00000000,0.10252994,Monitor
+Delaware,Office Supplies,Appliances,127.94000000,33.31020000,1,7,1,4.00000000,0.26035798,Monitor
+Louisiana,Office Supplies,Supplies,2029.62000000,33.31240000,1,2,1,2.00000000,0.01641312,Monitor
+Maine,Furniture,Furnishings,109.48000000,33.93880000,1,2,1,5.00000000,0.31000000,Monitor
+New Jersey,Office Supplies,Art,290.41000000,34.21670000,5,14,5,2.00000000,0.11782204,Monitor
+District of Columbia,Office Supplies,Paper,170.22000000,34.41160000,2,11,3,5.66666667,0.20215956,Monitor
+Rhode Island,Office Supplies,Supplies,144.16000000,34.75800000,1,6,1,5.00000000,0.24110710,Monitor
+Kansas,Office Supplies,Art,231.72000000,36.15240000,2,9,2,4.50000000,0.15601761,Monitor
+Minnesota,Office Supplies,Paper,374.80000000,36.49820000,4,10,4,4.00000000,0.09738047,Monitor
+Michigan,Office Supplies,Fasteners,162.58000000,37.08740000,3,23,3,6.00000000,0.22811785,Monitor
+Tennessee,Furniture,Chairs,1440.93600000,37.51540000,4,9,4,4.50000000,0.02603544,Monitor
+North Carolina,Office Supplies,Art,1651.36000000,37.54450000,13,58,15,3.66666667,0.02273550,Monitor
+Idaho,Technology,Accessories,120.97000000,37.78740000,1,3,1,3.00000000,0.31237001,Monitor
+Washington,Office Supplies,Supplies,434.42000000,38.31190000,7,26,7,4.14285714,0.08819092,Monitor
+Washington,Office Supplies,Fasteners,2303.26000000,39.14200000,10,48,10,4.50000000,0.01699417,Monitor
+South Carolina,Technology,Phones,114.10000000,39.55000000,1,2,1,2.00000000,0.34662577,Monitor
+Michigan,Furniture,Bookcases,252.96000000,41.13320000,1,2,1,2.00000000,0.16260753,Monitor
+Nebraska,Office Supplies,Binders,442.40000000,41.39700000,2,8,2,2.00000000,0.09357369,Monitor
+Ohio,Office Supplies,Fasteners,880.84000000,41.56930000,7,46,7,4.00000000,0.04719279,Monitor
+Kentucky,Furniture,Bookcases,261.96000000,41.91360000,1,2,1,3.00000000,0.16000000,Monitor
+Massachusetts,Office Supplies,Art,744.30000000,42.05880000,5,14,6,3.66666667,0.05650786,Monitor
+Vermont,Office Supplies,Paper,218.20000000,43.33400000,1,5,2,4.00000000,0.19859762,Monitor
+Tennessee,Office Supplies,Envelopes,371.41600000,43.39020000,4,18,4,4.50000000,0.11682372,Monitor
+West Virginia,Office Supplies,Binders,230.64000000,43.43360000,1,7,2,4.00000000,0.18831772,Monitor
+Mississippi,Office Supplies,Envelopes,261.37000000,43.49090000,2,13,2,3.50000000,0.16639591,Monitor
+Mississippi,Office Supplies,Storage,300.61000000,44.64480000,3,10,3,4.66666667,0.14851402,Monitor
+North Carolina,Office Supplies,Labels,170.60000000,45.06560000,3,12,3,3.66666667,0.26415944,Monitor
+New Mexico,Office Supplies,Binders,249.63200000,45.08400000,4,16,5,5.40000000,0.18060185,Monitor
+Illinois,Office Supplies,Labels,455.84000000,45.08610000,7,28,7,3.85714286,0.09890773,Monitor
+Colorado,Office Supplies,Appliances,507.99200000,45.47140000,4,10,4,5.00000000,0.08951204,Monitor
+Iowa,Office Supplies,Art,345.58000000,45.49380000,3,8,3,6.33333333,0.13164477,Monitor
+Arizona,Furniture,Chairs,4002.16000000,46.03190000,8,26,9,3.33333333,0.01150176,Monitor
+Pennsylvania,Office Supplies,Art,1598.83200000,46.15600000,21,74,21,4.52380952,0.02886857,Monitor
+South Carolina,Office Supplies,Storage,961.14000000,46.44120000,2,18,3,5.33333333,0.04831887,Monitor
+Tennessee,Technology,Accessories,823.09600000,47.23950000,7,19,7,4.85714286,0.05739245,Monitor
+South Carolina,Office Supplies,Paper,99.00000000,47.52000000,3,15,3,2.66666667,0.48000000,Monitor
+Tennessee,Office Supplies,Art,1382.95200000,48.68880000,11,50,12,3.83333333,0.03520643,Monitor
+New Jersey,Office Supplies,Envelopes,102.58000000,49.18220000,3,10,3,4.33333333,0.47945213,Monitor
+South Dakota,Office Supplies,Binders,299.83000000,50.62500000,1,12,2,5.00000000,0.16884568,Monitor
+Rhode Island,Furniture,Bookcases,375.98000000,50.82540000,1,1,1,5.00000000,0.13518113,Monitor
+North Dakota,Office Supplies,Art,834.84000000,51.88120000,2,18,4,2.75000000,0.06214508,Monitor
+Missouri,Furniture,Bookcases,252.94000000,53.23500000,1,3,1,5.00000000,0.21046493,Monitor
+Utah,Technology,Phones,281.48800000,53.75370000,2,13,2,0.50000000,0.19096267,Monitor
+Virginia,Office Supplies,Supplies,416.98000000,54.06200000,4,14,4,3.00000000,0.12965130,Monitor
+Missouri,Office Supplies,Art,258.94000000,54.58440000,1,6,1,5.00000000,0.21079941,Monitor
+Oklahoma,Furniture,Bookcases,341.96000000,54.71360000,1,2,1,2.00000000,0.16000000,Monitor
+Minnesota,Office Supplies,Labels,471.90000000,55.21320000,4,16,4,5.00000000,0.11700191,Monitor
+New Mexico,Technology,Phones,489.77600000,55.96160000,2,12,2,4.50000000,0.11425958,Monitor
+Alabama,Office Supplies,Appliances,208.16000000,56.20320000,1,1,1,3.00000000,0.27000000,Monitor
+Louisiana,Furniture,Bookcases,467.70000000,57.19280000,2,5,2,2.50000000,0.12228523,Monitor
+Kentucky,Office Supplies,Paper,435.08000000,57.44620000,4,11,4,2.75000000,0.13203595,Monitor
+Colorado,Furniture,Furnishings,2382.75200000,58.67660000,13,53,16,3.37500000,0.02462556,Monitor
+Connecticut,Office Supplies,Art,404.00000000,60.06120000,5,18,5,4.00000000,0.14866634,Monitor
+Louisiana,Furniture,Chairs,559.88000000,60.54880000,1,4,1,4.00000000,0.10814603,Monitor
+Kansas,Technology,Phones,224.75000000,62.93000000,1,5,1,3.00000000,0.28000000,Monitor
+Delaware,Technology,Accessories,234.90000000,63.12900000,2,8,2,4.50000000,0.26874840,Monitor
+Maryland,Office Supplies,Labels,229.48000000,64.48560000,2,13,2,4.00000000,0.28100750,Monitor
+Utah,Office Supplies,Storage,273.74000000,65.43500000,1,2,1,4.00000000,0.23904070,Monitor
+Indiana,Office Supplies,Art,278.58000000,66.01660000,7,30,7,4.00000000,0.23697538,Monitor
+Idaho,Office Supplies,Appliances,268.84000000,66.07360000,1,4,1,5.00000000,0.24577295,Monitor
+North Carolina,Furniture,Furnishings,774.96800000,67.16340000,7,33,7,4.57142857,0.08666603,Monitor
+New Hampshire,Office Supplies,Art,274.88000000,68.36400000,1,6,1,6.00000000,0.24870489,Monitor
+Texas,Office Supplies,Fasteners,1677.10400000,68.79660000,14,63,14,3.85714286,0.04102107,Monitor
+Oregon,Furniture,Furnishings,588.43200000,68.99220000,3,14,4,5.50000000,0.11724753,Monitor
+Ohio,Office Supplies,Art,3149.06400000,69.28600000,20,82,21,3.47619048,0.02200209,Monitor
+Kansas,Office Supplies,Binders,152.00000000,69.92000000,1,5,1,3.00000000,0.46000000,Monitor
+New Mexico,Office Supplies,Storage,675.37000000,70.16610000,3,16,3,4.33333333,0.10389283,Monitor
+Nevada,Technology,Phones,1159.12800000,70.19550000,1,9,1,6.00000000,0.06055889,Monitor
+Nevada,Furniture,Furnishings,225.45000000,70.72200000,1,5,1,3.00000000,0.31369261,Monitor
+Alabama,Office Supplies,Art,448.20000000,72.15830000,4,25,4,4.75000000,0.16099576,Monitor
+Missouri,Office Supplies,Paper,398.47000000,72.25040000,4,24,6,4.66666667,0.18131955,Monitor
+North Carolina,Office Supplies,Envelopes,379.93600000,72.46740000,4,11,4,3.25000000,0.19073581,Monitor
+Wisconsin,Office Supplies,Labels,457.29000000,72.59370000,4,13,5,3.40000000,0.15874762,Monitor
+Connecticut,Furniture,Furnishings,1108.81000000,73.97350000,4,11,4,3.75000000,0.06671432,Monitor
+Massachusetts,Office Supplies,Labels,244.50000000,75.15380000,3,12,4,4.50000000,0.30737751,Monitor
+Oregon,Technology,Accessories,703.48000000,75.67670000,4,14,4,3.25000000,0.10757477,Monitor
+Wisconsin,Office Supplies,Storage,1063.07000000,76.31320000,5,19,6,3.66666667,0.07178568,Monitor
+Utah,Furniture,Bookcases,1319.94000000,77.57640000,1,3,1,4.00000000,0.05877267,Monitor
+Pennsylvania,Office Supplies,Envelopes,658.88800000,78.92130000,7,22,7,4.28571429,0.11977954,Monitor
+Arizona,Furniture,Furnishings,1167.77600000,79.11640000,8,32,8,4.75000000,0.06774964,Monitor
+Montana,Office Supplies,Storage,1476.37000000,80.56650000,2,11,3,4.33333333,0.05457067,Monitor
+Missouri,Office Supplies,Supplies,4200.05000000,83.28100000,1,5,1,5.00000000,0.01982857,Monitor
+Connecticut,Office Supplies,Binders,1282.48000000,83.37440000,7,20,7,4.00000000,0.06501029,Monitor
+Colorado,Office Supplies,Paper,777.11200000,85.13200000,10,24,10,4.00000000,0.10954920,Monitor
+Arkansas,Office Supplies,Envelopes,552.94000000,85.98180000,1,3,1,5.00000000,0.15549933,Monitor
+Florida,Office Supplies,Storage,2937.26400000,86.89740000,12,44,12,3.41666667,0.02958447,Monitor
+Maryland,Office Supplies,Art,935.41000000,87.23180000,5,27,8,2.87500000,0.09325515,Monitor
+New York,Office Supplies,Fasteners,895.70000000,88.04280000,14,63,14,4.50000000,0.09829496,Monitor
+Massachusetts,Furniture,Chairs,354.90000000,88.72500000,1,5,1,3.00000000,0.25000000,Monitor
+Delaware,Furniture,Furnishings,537.22000000,88.81300000,5,16,6,4.50000000,0.16531961,Monitor
+Rhode Island,Furniture,Furnishings,440.10000000,89.16180000,2,12,3,2.66666667,0.20259441,Monitor
+Oklahoma,Office Supplies,Storage,1793.95000000,89.20050000,3,10,3,3.33333333,0.04972296,Monitor
+Maryland,Office Supplies,Envelopes,199.90000000,89.95500000,1,5,1,0.00000000,0.45000000,Monitor
+Illinois,Office Supplies,Art,2911.70400000,91.37550000,26,106,28,3.75000000,0.03138214,Monitor
+Indiana,Office Supplies,Labels,205.95000000,91.44000000,2,14,2,4.50000000,0.44399126,Monitor
+Tennessee,Furniture,Furnishings,2055.11200000,92.88810000,15,57,17,3.94117647,0.04519856,Monitor
+California,Office Supplies,Fasteners,1447.90000000,93.06900000,23,87,23,3.43478261,0.06427861,Monitor
+Missouri,Office Supplies,Storage,919.60000000,93.31680000,3,13,4,4.50000000,0.10147542,Monitor
+Georgia,Office Supplies,Art,830.68000000,94.97380000,9,37,10,4.10000000,0.11433259,Monitor
+Maryland,Furniture,Bookcases,592.82000000,97.57820000,2,7,3,5.33333333,0.16460005,Monitor
+Rhode Island,Technology,Accessories,362.98000000,98.13860000,2,6,2,2.50000000,0.27036917,Monitor
+Iowa,Office Supplies,Binders,982.82000000,99.16890000,4,25,6,5.33333333,0.10090240,Monitor
+Wyoming,Furniture,Chairs,1603.13600000,100.19600000,1,4,1,5.00000000,0.06250000,Monitor
+Nebraska,Office Supplies,Paper,440.03000000,100.23060000,5,17,6,4.66666667,0.22778129,Monitor
+Delaware,Furniture,Bookcases,460.96000000,101.65080000,1,2,1,6.00000000,0.22051978,Monitor
+Kansas,Office Supplies,Storage,507.67000000,101.68840000,2,3,2,2.00000000,0.20030413,Monitor
+Pennsylvania,Office Supplies,Labels,1063.16800000,102.68860000,14,62,14,4.07142857,0.09658737,Monitor
+Missouri,Furniture,Furnishings,464.52000000,104.12000000,4,12,4,2.25000000,0.22414535,Monitor
+Virginia,Office Supplies,Labels,329.80000000,107.49920000,6,23,7,3.14285714,0.32595270,Monitor
+Vermont,Technology,Accessories,323.01000000,110.65130000,2,9,2,4.50000000,0.34256308,Monitor
+South Dakota,Office Supplies,Appliances,435.32000000,112.40640000,1,2,1,5.00000000,0.25821557,Monitor
+Washington,Office Supplies,Art,2777.93000000,112.78400000,18,52,20,4.20000000,0.04060002,Monitor
+Nebraska,Furniture,Chairs,563.94000000,112.78800000,1,3,1,3.00000000,0.20000000,Monitor
+Texas,Office Supplies,Labels,1183.35200000,113.25580000,18,59,18,4.38888889,0.09570762,Monitor
+Colorado,Technology,Accessories,1705.63200000,114.73220000,9,49,10,3.20000000,0.06726668,Monitor
+North Carolina,Furniture,Chairs,2698.59200000,116.84890000,10,33,10,4.60000000,0.04329995,Monitor
+Delaware,Office Supplies,Art,640.48000000,117.64780000,4,23,5,4.80000000,0.18368692,Monitor
+Florida,Office Supplies,Labels,1089.22400000,117.92850000,10,33,11,3.72727273,0.10826836,Monitor
+Arizona,Technology,Accessories,1654.40800000,118.30160000,11,46,12,4.41666667,0.07150691,Monitor
+Michigan,Office Supplies,Art,651.74000000,118.49620000,10,45,10,4.50000000,0.18181514,Monitor
+Alabama,Furniture,Chairs,679.94000000,119.72520000,2,3,2,4.50000000,0.17608201,Monitor
+North Carolina,Technology,Copiers,959.96800000,119.99600000,1,4,1,5.00000000,0.12500000,Monitor
+Illinois,Office Supplies,Envelopes,591.07200000,120.44460000,5,17,5,4.80000000,0.20377314,Monitor
+Oregon,Office Supplies,Paper,717.12800000,121.03110000,9,37,11,3.63636364,0.16877196,Monitor
+Rhode Island,Office Supplies,Binders,505.34000000,122.39050000,5,15,5,3.20000000,0.24219436,Monitor
+Massachusetts,Technology,Accessories,559.96000000,125.76660000,3,16,3,4.66666667,0.22459926,Monitor
+Mississippi,Furniture,Bookcases,504.90000000,126.22500000,1,5,1,6.00000000,0.25000000,Monitor
+Delaware,Office Supplies,Paper,420.45000000,128.67760000,5,16,5,5.20000000,0.30604733,Monitor
+Delaware,Office Supplies,Envelopes,381.67000000,130.55450000,3,23,3,4.66666667,0.34206120,Monitor
+Maine,Technology,Phones,437.85000000,131.35500000,1,3,1,5.00000000,0.30000000,Monitor
+Ohio,Office Supplies,Envelopes,587.62400000,131.78370000,7,20,7,3.71428571,0.22426535,Monitor
+New Mexico,Furniture,Furnishings,755.22000000,132.00390000,2,12,2,6.00000000,0.17478867,Monitor
+South Dakota,Technology,Accessories,400.97000000,132.58980000,1,3,1,5.00000000,0.33067262,Monitor
+Wisconsin,Furniture,Furnishings,959.59000000,134.31850000,9,36,9,3.77777778,0.13997489,Monitor
+Alabama,Office Supplies,Storage,973.44000000,136.81760000,2,11,2,5.00000000,0.14055062,Monitor
+New Hampshire,Technology,Accessories,561.94000000,137.74300000,2,6,3,4.00000000,0.24512048,Monitor
+Georgia,Furniture,Tables,909.74000000,137.94700000,2,5,2,4.50000000,0.15163343,Monitor
+New Jersey,Furniture,Furnishings,983.22000000,138.17130000,9,30,9,4.55555556,0.14052938,Monitor
+Nebraska,Office Supplies,Storage,1477.50000000,138.67300000,2,11,3,3.33333333,0.09385651,Monitor
+Virginia,Office Supplies,Art,1120.72000000,140.04230000,10,51,11,4.00000000,0.12495744,Monitor
+New Jersey,Furniture,Bookcases,2306.88000000,141.39200000,2,6,2,3.50000000,0.06129144,Monitor
+Colorado,Technology,Phones,2065.57600000,141.65970000,7,30,10,3.70000000,0.06858121,Monitor
+Massachusetts,Furniture,Furnishings,608.07000000,142.97520000,4,16,5,4.60000000,0.23512951,Monitor
+Kansas,Office Supplies,Paper,380.46000000,143.38860000,2,7,2,4.00000000,0.37688220,Monitor
+Alabama,Office Supplies,Binders,617.92000000,144.11200000,7,32,8,4.00000000,0.23322113,Monitor
+Maryland,Office Supplies,Binders,642.62000000,145.63460000,7,25,7,4.00000000,0.22662631,Monitor
+Missouri,Furniture,Tables,697.16000000,146.40360000,1,4,1,4.00000000,0.21000000,Monitor
+Georgia,Office Supplies,Envelopes,311.24000000,146.46200000,3,14,3,4.00000000,0.47057576,Monitor
+Mississippi,Office Supplies,Art,550.36000000,146.79160000,3,20,4,5.50000000,0.26671924,Monitor
+Oregon,Technology,Phones,2138.30400000,148.68770000,7,18,7,3.85714286,0.06953534,Monitor
+Virginia,Furniture,Bookcases,697.91000000,148.86960000,2,6,2,4.50000000,0.21330773,Monitor
+Iowa,Office Supplies,Paper,716.81000000,149.73550000,6,24,7,3.57142857,0.20889148,Monitor
+Nebraska,Office Supplies,Appliances,438.34000000,151.76840000,2,9,2,4.50000000,0.34623443,Monitor
+Vermont,Office Supplies,Appliances,573.94000000,152.02320000,1,3,1,4.00000000,0.26487647,Monitor
+Minnesota,Office Supplies,Appliances,596.46000000,152.29540000,3,17,3,4.66666667,0.25533213,Monitor
+Delaware,Office Supplies,Storage,586.94000000,157.13560000,2,8,2,4.50000000,0.26772004,Monitor
+Tennessee,Office Supplies,Appliances,1945.20000000,158.97000000,7,29,7,4.42857143,0.08172424,Monitor
+Kentucky,Furniture,Tables,842.94000000,160.15860000,1,3,1,5.00000000,0.19000000,Monitor
+North Dakota,Office Supplies,Storage,725.76000000,162.09480000,1,4,1,2.00000000,0.22334491,Monitor
+Rhode Island,Office Supplies,Paper,934.54000000,162.56560000,8,35,9,2.33333333,0.17395253,Monitor
+Arkansas,Technology,Phones,738.95000000,166.48500000,2,5,2,4.00000000,0.22529941,Monitor
+Washington,Office Supplies,Envelopes,354.59000000,168.27670000,5,16,5,5.60000000,0.47456696,Monitor
+Mississippi,Office Supplies,Appliances,645.88000000,168.45120000,2,6,2,2.50000000,0.26080882,Monitor
+Arkansas,Furniture,Furnishings,503.77000000,169.52400000,2,9,2,5.50000000,0.33651071,Monitor
+Florida,Furniture,Furnishings,3564.74400000,170.69730000,21,80,24,3.54166667,0.04788487,Monitor
+Washington,Furniture,Chairs,10196.58400000,170.76880000,20,79,22,3.63636364,0.01674765,Monitor
+Indiana,Furniture,Furnishings,1933.00000000,170.92580000,11,35,11,4.90909091,0.08842514,Monitor
+Utah,Office Supplies,Binders,839.64000000,173.95960000,4,25,6,4.00000000,0.20718355,Monitor
+Oklahoma,Office Supplies,Binders,1075.57000000,174.24420000,8,37,9,4.00000000,0.16200173,Monitor
+Oklahoma,Furniture,Furnishings,609.35000000,175.12470000,3,12,3,5.33333333,0.28739591,Monitor
+Rhode Island,Technology,Phones,629.95000000,176.38600000,1,5,1,6.00000000,0.28000000,Monitor
+Utah,Office Supplies,Paper,491.68000000,179.14960000,4,27,6,5.50000000,0.36436219,Monitor
+Nevada,Technology,Machines,2396.40000000,179.73000000,1,10,1,7.00000000,0.07500000,Monitor
+Mississippi,Furniture,Furnishings,424.33000000,180.19180000,4,23,4,5.00000000,0.42465015,Monitor
+Georgia,Furniture,Furnishings,1026.36000000,185.03710000,12,42,13,4.15384615,0.18028479,Monitor
+Indiana,Office Supplies,Storage,2984.76000000,185.44980000,7,29,8,5.37500000,0.06213223,Monitor
+Missouri,Technology,Accessories,1005.16000000,186.10500000,4,22,5,3.00000000,0.18514963,Monitor
+Virginia,Office Supplies,Binders,633.82000000,186.94720000,7,29,7,3.42857143,0.29495314,Monitor
+Oklahoma,Office Supplies,Envelopes,452.40000000,188.21940000,2,5,2,1.50000000,0.41604642,Monitor
+Georgia,Technology,Machines,396.00000000,190.08000000,1,4,1,6.00000000,0.48000000,Monitor
+Connecticut,Technology,Accessories,789.69000000,193.75470000,5,13,5,4.00000000,0.24535539,Monitor
+New Hampshire,Furniture,Furnishings,764.45000000,199.11360000,4,16,4,3.75000000,0.26046648,Monitor
+Connecticut,Office Supplies,Storage,2058.17000000,199.57050000,7,26,7,4.71428571,0.09696502,Monitor
+Maryland,Technology,Phones,766.35000000,204.15910000,5,15,5,5.20000000,0.26640451,Monitor
+New York,Office Supplies,Supplies,2265.34000000,205.89430000,16,70,17,4.23529412,0.09088892,Monitor
+Washington,Furniture,Bookcases,1051.76000000,213.97500000,7,13,7,3.71428571,0.20344470,Monitor
+South Carolina,Office Supplies,Binders,908.82000000,217.37340000,4,25,6,2.50000000,0.23918202,Monitor
+West Virginia,Office Supplies,Paper,467.84000000,219.44160000,1,8,1,4.00000000,0.46905267,Monitor
+Missouri,Technology,Phones,606.92000000,222.78430000,2,8,2,4.00000000,0.36707358,Monitor
+Mississippi,Furniture,Chairs,896.40000000,225.26400000,1,4,1,2.00000000,0.25129853,Monitor
+Wisconsin,Office Supplies,Binders,1082.32000000,231.10020000,10,48,11,3.90909091,0.21352299,Monitor
+Massachusetts,Office Supplies,Storage,1286.35000000,231.70290000,5,13,5,2.40000000,0.18012431,Monitor
+Minnesota,Furniture,Chairs,935.89000000,232.47030000,2,7,2,4.00000000,0.24839490,Monitor
+Louisiana,Technology,Accessories,752.88000000,232.88280000,2,4,2,2.50000000,0.30932260,Monitor
+Virginia,Office Supplies,Paper,1082.91000000,233.41250000,9,31,10,3.10000000,0.21554192,Monitor
+Connecticut,Technology,Phones,1705.94000000,235.24120000,3,6,3,5.33333333,0.13789535,Monitor
+Massachusetts,Furniture,Bookcases,1057.82000000,237.96460000,3,7,3,3.33333333,0.22495755,Monitor
+Louisiana,Technology,Machines,711.97000000,239.98500000,1,3,1,4.00000000,0.33707179,Monitor
+Indiana,Technology,Accessories,1187.04000000,240.94420000,6,28,8,3.37500000,0.20297901,Monitor
+Iowa,Technology,Phones,907.34000000,241.81980000,3,9,3,3.66666667,0.26651509,Monitor
+Pennsylvania,Furniture,Furnishings,5563.16000000,243.62500000,33,138,37,2.97297297,0.04379256,Monitor
+Rhode Island,Furniture,Chairs,872.32000000,244.24960000,1,4,1,2.00000000,0.28000000,Monitor
+Connecticut,Office Supplies,Appliances,1114.95000000,244.71070000,2,9,2,1.00000000,0.21948132,Monitor
+New Mexico,Technology,Accessories,1174.28000000,245.83330000,4,14,4,4.00000000,0.20934811,Monitor
+Indiana,Office Supplies,Envelopes,675.56000000,245.85600000,3,16,3,4.00000000,0.36392918,Monitor
+Kentucky,Office Supplies,Appliances,1004.48000000,245.97060000,5,20,5,3.60000000,0.24487357,Monitor
+Tennessee,Technology,Phones,3288.20000000,246.84470000,7,38,8,4.75000000,0.07506986,Monitor
+New Hampshire,Technology,Phones,851.95000000,247.48500000,1,5,1,6.00000000,0.29049240,Monitor
+New Jersey,Technology,Accessories,1286.24000000,247.79620000,6,22,6,4.33333333,0.19265160,Monitor
+Texas,Office Supplies,Art,5281.63200000,247.99070000,46,187,49,4.06122449,0.04695342,Monitor
+Wisconsin,Technology,Phones,1107.92000000,253.87260000,5,24,6,4.33333333,0.22914344,Monitor
+Texas,Office Supplies,Envelopes,1247.01600000,257.39170000,14,41,14,4.57142857,0.20640609,Monitor
+Arizona,Technology,Phones,3743.56800000,258.03310000,11,39,12,2.91666667,0.06892705,Monitor
+Idaho,Furniture,Tables,1128.39000000,259.52970000,1,3,1,5.00000000,0.23000000,Monitor
+Oregon,Office Supplies,Labels,758.16000000,259.89840000,3,18,3,4.00000000,0.34280152,Monitor
+Louisiana,Office Supplies,Binders,659.68000000,262.54340000,3,20,3,2.00000000,0.39798599,Monitor
+Minnesota,Office Supplies,Storage,1216.68000000,262.89110000,5,19,5,3.60000000,0.21607251,Monitor
+Michigan,Office Supplies,Appliances,1261.68900000,263.45020000,6,20,6,4.33333333,0.20880756,Monitor
+Tennessee,Office Supplies,Paper,1880.36800000,268.87470000,18,68,18,4.11111111,0.14299047,Monitor
+Virginia,Technology,Phones,1259.35000000,269.71100000,6,22,6,4.00000000,0.21416683,Monitor
+Minnesota,Furniture,Tables,1156.46000000,270.43820000,2,5,2,5.50000000,0.23385003,Monitor
+New Mexico,Office Supplies,Paper,1058.66000000,275.85300000,4,24,6,5.00000000,0.26056808,Monitor
+Illinois,Technology,Accessories,2788.88800000,282.53320000,17,69,17,3.88235294,0.10130676,Monitor
+North Carolina,Office Supplies,Appliances,3397.12000000,285.41140000,12,39,12,3.83333333,0.08401570,Monitor
+New Jersey,Furniture,Chairs,1649.98000000,290.11980000,5,17,6,4.83333333,0.17583231,Monitor
+Florida,Office Supplies,Appliances,3500.82400000,290.76540000,12,46,13,4.69230769,0.08305627,Monitor
+Alabama,Technology,Phones,1332.43000000,297.91080000,2,7,2,3.50000000,0.22358458,Monitor
+Virginia,Office Supplies,Envelopes,701.45000000,311.09000000,6,31,6,4.66666667,0.44349562,Monitor
+Florida,Technology,Copiers,995.98400000,311.99480000,1,2,1,4.00000000,0.31325282,Monitor
+Oklahoma,Office Supplies,Appliances,2270.32000000,315.85250000,3,8,3,5.33333333,0.13912246,Monitor
+Maryland,Office Supplies,Paper,2789.76000000,317.77970000,6,31,7,3.14285714,0.11390933,Monitor
+Mississippi,Office Supplies,Paper,676.88000000,320.70800000,3,27,4,4.50000000,0.47380333,Monitor
+Arkansas,Office Supplies,Paper,2095.32000000,330.23060000,9,31,11,3.81818182,0.15760390,Monitor
+Delaware,Technology,Phones,1129.75000000,331.48670000,5,18,5,3.00000000,0.29341598,Monitor
+Michigan,Furniture,Furnishings,1615.64000000,334.90660000,10,43,11,4.18181818,0.20729036,Monitor
+Illinois,Technology,Copiers,1004.98400000,335.99440000,1,2,1,0.00000000,0.33432811,Monitor
+Vermont,Technology,Phones,1294.75000000,336.63500000,1,5,1,4.00000000,0.26000000,Monitor
+Ohio,Technology,Copiers,3190.94600000,336.99430000,3,9,3,3.00000000,0.10560953,Monitor
+Massachusetts,Office Supplies,Binders,1041.57000000,342.12570000,5,22,5,3.60000000,0.32847115,Monitor
+Louisiana,Furniture,Tables,1551.52000000,346.03960000,1,4,1,1.00000000,0.22303264,Monitor
+Georgia,Furniture,Chairs,1445.34000000,352.81190000,4,12,4,3.75000000,0.24410305,Monitor
+Massachusetts,Office Supplies,Paper,1701.96000000,355.05800000,10,47,12,4.16666667,0.20861712,Monitor
+Connecticut,Office Supplies,Paper,2110.54000000,357.82000000,10,40,11,3.63636364,0.16953955,Monitor
+New York,Office Supplies,Labels,3448.24000000,370.80080000,26,100,29,4.13793103,0.10753335,Monitor
+Maryland,Office Supplies,Appliances,1214.62000000,370.83100000,4,15,4,2.75000000,0.30530619,Monitor
+Arizona,Office Supplies,Paper,1875.59200000,376.63480000,12,45,13,3.23076923,0.20080849,Monitor
+Massachusetts,Office Supplies,Appliances,1227.81000000,377.96430000,2,10,2,3.50000000,0.30783615,Monitor
+Ohio,Furniture,Furnishings,3964.20000000,380.70900000,26,111,28,3.46428571,0.09603678,Monitor
+Ohio,Office Supplies,Appliances,4255.00000000,387.62850000,15,64,16,3.68750000,0.09109953,Monitor
+Mississippi,Furniture,Tables,2430.08000000,388.81280000,1,8,1,4.00000000,0.16000000,Monitor
+Maryland,Technology,Accessories,399.83000000,389.06430000,4,15,4,3.00000000,0.97307431,Monitor
+Kentucky,Furniture,Furnishings,1684.34000000,392.83740000,8,30,8,4.25000000,0.23322928,Monitor
+New Jersey,Office Supplies,Appliances,1739.16000000,394.23040000,8,30,9,4.66666667,0.22667863,Monitor
+Nebraska,Furniture,Furnishings,1685.36000000,394.57240000,2,16,2,2.50000000,0.23411758,Monitor
+Oklahoma,Technology,Accessories,1842.47000000,395.68590000,5,26,5,3.40000000,0.21475839,Monitor
+Alabama,Office Supplies,Paper,1500.70000000,396.93960000,5,20,6,4.00000000,0.26450297,Monitor
+New Jersey,Office Supplies,Paper,1461.03000000,401.23140000,11,38,14,4.28571429,0.27462229,Monitor
+Connecticut,Furniture,Chairs,1680.07000000,401.58600000,2,7,2,4.50000000,0.23902933,Monitor
+California,Office Supplies,Supplies,8473.74000000,403.68070000,21,70,21,3.66666667,0.04763902,Monitor
+Vermont,Office Supplies,Storage,1564.29000000,406.71540000,1,13,1,4.00000000,0.26000000,Monitor
+Indiana,Furniture,Tables,3541.84000000,412.92180000,3,11,3,5.00000000,0.11658398,Monitor
+Washington,Office Supplies,Appliances,1646.95000000,413.57980000,9,33,10,4.50000000,0.25111861,Monitor
+Mississippi,Technology,Accessories,639.24000000,415.99350000,4,13,4,3.50000000,0.65076262,Monitor
+Virginia,Office Supplies,Storage,2472.17000000,421.46620000,8,33,9,3.66666667,0.17048431,Monitor
+Nevada,Furniture,Tables,2590.48000000,437.18920000,2,10,2,2.50000000,0.16876764,Monitor
+Mississippi,Office Supplies,Binders,1270.98000000,437.39940000,6,31,7,4.00000000,0.34414342,Monitor
+New York,Office Supplies,Envelopes,1788.85000000,437.59410000,14,41,14,4.42857143,0.24462314,Monitor
+Washington,Technology,Phones,6621.41600000,439.82420000,22,75,24,3.75000000,0.06642449,Monitor
+Utah,Technology,Copiers,1499.95000000,449.98500000,1,5,1,2.00000000,0.30000000,Monitor
+Connecticut,Furniture,Bookcases,1716.74000000,456.67700000,2,13,2,1.50000000,0.26601407,Monitor
+Georgia,Technology,Accessories,2297.35000000,457.75210000,9,33,9,3.88888889,0.19925223,Monitor
+Michigan,Office Supplies,Storage,3630.07000000,463.49960000,12,50,14,3.92857143,0.12768338,Monitor
+Wisconsin,Office Supplies,Paper,1231.16000000,464.03700000,5,27,6,4.33333333,0.37691039,Monitor
+North Carolina,Office Supplies,Paper,2391.15200000,466.08410000,20,83,21,3.85714286,0.19492031,Monitor
+Massachusetts,Technology,Copiers,162.98000000,467.99220000,1,2,1,4.00000000,2.87147012,Monitor
+Oklahoma,Furniture,Tables,2193.94000000,468.10900000,3,10,3,1.66666667,0.21336454,Monitor
+Colorado,Furniture,Chairs,6217.20800000,489.99260000,10,37,11,3.45454545,0.07881232,Monitor
+Washington,Office Supplies,Labels,1524.61000000,499.21830000,11,46,11,4.54545455,0.32744000,Monitor
+Arkansas,Office Supplies,Binders,1363.65000000,501.71540000,5,34,7,2.14285714,0.36792095,Monitor
+Pennsylvania,Office Supplies,Paper,3786.89600000,503.90230000,35,145,38,3.65789474,0.13306473,Monitor
+Wisconsin,Furniture,Bookcases,2714.62000000,505.18640000,4,19,4,4.50000000,0.18609839,Monitor
+Minnesota,Technology,Accessories,1626.58000000,508.80360000,5,22,7,4.14285714,0.31280576,Monitor
+Florida,Office Supplies,Paper,3143.17600000,534.57060000,28,125,32,4.03125000,0.17007339,Monitor
+Virginia,Furniture,Furnishings,2470.47000000,549.11740000,9,54,11,3.36363636,0.22227244,Monitor
+Arkansas,Technology,Accessories,3114.49000000,558.28520000,6,38,9,2.88888889,0.17925413,Monitor
+Texas,Technology,Accessories,11538.20000000,567.11870000,41,161,45,3.62222222,0.04915140,Monitor
+Ohio,Office Supplies,Paper,6120.84000000,568.45240000,34,125,41,3.43902439,0.09287163,Monitor
+Georgia,Office Supplies,Appliances,2301.33000000,569.26080000,5,21,5,2.80000000,0.24736166,Monitor
+Washington,Technology,Machines,5604.75200000,573.18370000,6,19,6,2.83333333,0.10226745,Monitor
+Pennsylvania,Office Supplies,Appliances,3975.03200000,579.98750000,10,35,11,3.63636364,0.14590763,Monitor
+Kentucky,Office Supplies,Storage,3408.24000000,586.58920000,8,48,8,3.12500000,0.17210912,Monitor
+Kentucky,Technology,Phones,2363.85000000,588.11930000,4,15,5,4.00000000,0.24879722,Monitor
+Kentucky,Technology,Accessories,2985.52000000,606.55380000,5,25,5,3.40000000,0.20316521,Monitor
+North Carolina,Technology,Phones,7141.31200000,609.53150000,18,57,18,2.94444444,0.08535287,Monitor
+New Jersey,Technology,Phones,2080.89000000,623.55020000,4,19,5,5.00000000,0.29965553,Monitor
+New York,Office Supplies,Art,4635.86000000,625.65330000,46,225,55,4.32727273,0.13495949,Monitor
+Kentucky,Technology,Copiers,1444.98000000,629.99100000,1,2,1,3.00000000,0.43598597,Monitor
+Maryland,Office Supplies,Storage,637.52000000,631.48080000,1,12,2,3.00000000,0.99052704,Monitor
+Alabama,Technology,Accessories,1922.83000000,632.17460000,5,19,5,3.20000000,0.32877301,Monitor
+Wisconsin,Office Supplies,Appliances,2272.29000000,632.96360000,5,26,5,5.00000000,0.27855758,Monitor
+Massachusetts,Technology,Phones,2064.46000000,637.57530000,7,27,8,3.25000000,0.30883393,Monitor
+Pennsylvania,Technology,Accessories,5976.23200000,653.27760000,18,73,21,3.57142857,0.10931262,Monitor
+California,Office Supplies,Labels,4481.76000000,663.61390000,45,204,48,3.93750000,0.14806993,Monitor
+Indiana,Office Supplies,Paper,2723.47000000,673.56800000,15,68,19,4.31578947,0.24731978,Monitor
+Oklahoma,Furniture,Chairs,2528.52000000,677.51940000,3,12,3,5.33333333,0.26795098,Monitor
+Texas,Technology,Copiers,2744.94400000,677.98510000,2,7,2,3.50000000,0.24699415,Monitor
+Ohio,Technology,Accessories,6229.65600000,712.60330000,29,118,30,3.30000000,0.11438887,Monitor
+Maryland,Furniture,Chairs,3507.15000000,719.98560000,5,21,5,2.20000000,0.20529079,Monitor
+Washington,Office Supplies,Storage,8762.26000000,735.56010000,26,101,29,3.93103448,0.08394639,Monitor
+Michigan,Office Supplies,Paper,2078.28000000,739.20840000,15,62,17,3.82352941,0.35568278,Monitor
+Virginia,Technology,Accessories,2552.68000000,749.41740000,7,23,7,3.71428571,0.29358063,Monitor
+North Carolina,Technology,Accessories,3590.01600000,750.22540000,13,59,15,4.80000000,0.20897550,Monitor
+Michigan,Furniture,Tables,4026.17000000,750.44850000,5,20,5,4.00000000,0.18639265,Monitor
+Virginia,Technology,Copiers,1599.92000000,751.96240000,1,8,1,5.00000000,0.47000000,Monitor
+California,Office Supplies,Envelopes,3216.67000000,754.32310000,27,90,27,3.44444444,0.23450435,Monitor
+New Jersey,Office Supplies,Storage,4834.90000000,762.32420000,8,32,8,5.50000000,0.15767114,Monitor
+Maryland,Furniture,Furnishings,3240.82000000,807.04340000,10,49,12,4.16666667,0.24902444,Monitor
+Nebraska,Technology,Phones,858.84000000,808.66250000,3,16,4,4.00000000,0.94157526,Monitor
+Oklahoma,Technology,Phones,3195.23000000,808.81170000,6,28,6,3.16666667,0.25313098,Monitor
+Virginia,Furniture,Chairs,3415.92000000,811.80280000,5,14,5,4.40000000,0.23765276,Monitor
+Washington,Furniture,Furnishings,4601.94000000,815.51400000,33,121,34,4.20588235,0.17721092,Monitor
+Michigan,Technology,Machines,3458.95500000,832.08430000,2,5,2,4.50000000,0.24055945,Monitor
+Missouri,Office Supplies,Binders,2163.76000000,836.04480000,5,20,6,4.33333333,0.38638518,Monitor
+California,Office Supplies,Art,12814.90000000,871.19190000,91,403,101,3.79207921,0.06798273,Monitor
+Delaware,Office Supplies,Binders,2111.59000000,874.89540000,8,40,9,3.77777778,0.41433015,Monitor
+Georgia,Furniture,Bookcases,3865.50000000,883.26200000,5,26,5,2.00000000,0.22849877,Monitor
+Virginia,Office Supplies,Appliances,2014.93000000,891.74250000,7,26,7,4.00000000,0.44256748,Monitor
+Illinois,Office Supplies,Paper,5136.24800000,893.33500000,39,178,43,3.81395349,0.17392754,Monitor
+Georgia,Office Supplies,Storage,6967.70000000,980.79990000,10,45,12,3.08333333,0.14076380,Monitor
+Georgia,Office Supplies,Paper,2551.69000000,985.11510000,12,77,16,3.06250000,0.38606379,Monitor
+Kentucky,Office Supplies,Binders,3105.35000000,987.52640000,10,30,11,4.63636364,0.31800808,Monitor
+Illinois,Technology,Phones,11994.06400000,1030.82220000,27,76,27,4.00000000,0.08594436,Monitor
+Wisconsin,Technology,Accessories,3903.67000000,1038.27470000,11,49,11,4.09090909,0.26597399,Monitor
+California,Furniture,Chairs,32951.29600000,1044.50420000,68,263,71,3.94366197,0.03169843,Monitor
+California,Furniture,Bookcases,16282.24000000,1104.31830000,27,112,27,3.33333333,0.06782349,Monitor
+Florida,Technology,Phones,13386.88000000,1119.54630000,23,96,23,4.00000000,0.08363011,Monitor
+Indiana,Furniture,Chairs,4255.36000000,1143.86000000,4,15,4,2.75000000,0.26880452,Monitor
+Indiana,Office Supplies,Appliances,4322.47000000,1180.31600000,7,29,7,4.00000000,0.27306517,Monitor
+Virginia,Furniture,Tables,6946.11000000,1211.29870000,7,34,7,3.57142857,0.17438519,Monitor
+Missouri,Office Supplies,Appliances,3539.43000000,1226.03180000,6,33,7,4.00000000,0.34639244,Monitor
+Washington,Office Supplies,Paper,4789.19000000,1254.53680000,38,179,45,4.02222222,0.26195177,Monitor
+Texas,Technology,Phones,13739.26400000,1256.84360000,42,175,44,3.72727273,0.09147823,Monitor
+Minnesota,Office Supplies,Binders,3234.03000000,1273.95690000,7,22,8,2.87500000,0.39392241,Monitor
+Indiana,Office Supplies,Binders,4124.91000000,1281.76390000,12,41,13,5.00000000,0.31073742,Monitor
+Rhode Island,Office Supplies,Storage,2819.61000000,1297.71280000,8,33,8,3.62500000,0.46024549,Monitor
+Pennsylvania,Technology,Copiers,4241.92200000,1369.98970000,3,13,3,4.66666667,0.32296438,Monitor
+Texas,Office Supplies,Paper,8665.76000000,1375.06380000,77,342,87,3.65517241,0.15867781,Monitor
+Montana,Technology,Copiers,3026.95000000,1379.97700000,1,5,1,5.00000000,0.45589686,Monitor
+Georgia,Technology,Phones,5599.89000000,1392.59220000,9,44,12,3.16666667,0.24868206,Monitor
+New Jersey,Office Supplies,Binders,3642.07000000,1414.25920000,8,29,9,4.44444444,0.38831192,Monitor
+Michigan,Technology,Phones,5413.51000000,1414.48750000,15,51,17,4.94117647,0.26128842,Monitor
+Indiana,Technology,Phones,5184.82000000,1431.52070000,8,40,9,4.77777778,0.27609844,Monitor
+Georgia,Technology,Copiers,3013.95000000,1439.97600000,1,5,1,2.00000000,0.47777037,Monitor
+Alabama,Technology,Machines,3040.00000000,1459.20000000,1,8,1,3.00000000,0.48000000,Monitor
+Michigan,Technology,Accessories,4643.95000000,1461.88830000,10,44,11,4.54545455,0.31479415,Monitor
+Kentucky,Furniture,Chairs,5534.95000000,1600.33110000,9,34,11,3.81818182,0.28913199,Monitor
+Nevada,Office Supplies,Binders,4929.55200000,1728.80200000,5,17,5,4.60000000,0.35070165,Monitor
+Wisconsin,Furniture,Chairs,6563.24000000,1830.91090000,7,38,9,4.66666667,0.27896449,Monitor
+New York,Technology,Accessories,8349.73000000,1887.44490000,38,165,44,3.90909091,0.22604861,Monitor
+California,Technology,Machines,18440.03200000,2068.71130000,13,44,13,3.61538462,0.11218588,Monitor
+Georgia,Office Supplies,Binders,5106.71000000,2137.48070000,13,44,14,3.85714286,0.41856316,Monitor
+New York,Furniture,Furnishings,11380.57000000,2169.22660000,62,256,68,4.10294118,0.19060790,Monitor
+Washington,Furniture,Tables,12004.38000000,2266.70680000,11,47,11,3.72727273,0.18882331,Monitor
+New York,Office Supplies,Paper,10144.50000000,2364.78040000,76,305,85,4.04705882,0.23310961,Monitor
+Michigan,Furniture,Chairs,9231.36000000,2388.23100000,11,44,13,3.61538462,0.25870847,Monitor
+New York,Office Supplies,Storage,17246.28000000,2451.59480000,57,231,64,4.04687500,0.14215209,Monitor
+New York,Office Supplies,Appliances,9574.34000000,2587.49890000,22,101,22,4.50000000,0.27025350,Monitor
+New Jersey,Technology,Machines,9913.85000000,2709.95220000,3,19,3,5.00000000,0.27335013,Monitor
+Virginia,Technology,Machines,4749.95000000,2799.98400000,1,5,1,2.00000000,0.58947652,Monitor
+Washington,Office Supplies,Binders,12491.44800000,3188.13900000,50,272,59,4.10169492,0.25522574,Monitor
+California,Technology,Phones,40634.28800000,3257.82720000,97,385,101,4.12871287,0.08017434,Monitor
+Washington,Technology,Accessories,13025.76000000,3277.16560000,31,123,34,4.02941176,0.25159112,Monitor
+California,Furniture,Furnishings,17716.29000000,3435.88140000,103,429,109,3.94495413,0.19393910,Monitor
+Rhode Island,Technology,Copiers,5499.87000000,3491.93880000,2,13,2,4.50000000,0.63491297,Monitor
+New York,Technology,Copiers,2692.95200000,4009.98580000,2,6,2,4.00000000,1.48906694,Monitor
+New York,Furniture,Chairs,27208.07500000,4256.06540000,40,175,44,4.29545455,0.15642655,Monitor
+California,Office Supplies,Storage,30384.36000000,4277.76150000,90,364,94,3.79787234,0.14078827,Monitor
+California,Office Supplies,Appliances,18560.29000000,4720.83960000,62,239,62,3.82258065,0.25435161,Monitor
+California,Office Supplies,Paper,20908.01000000,4976.25350000,150,656,174,3.75287356,0.23800704,Monitor
+Delaware,Technology,Copiers,5517.97000000,5039.98560000,1,3,1,5.00000000,0.91337677,Monitor
+California,Technology,Copiers,16853.64800000,6299.88990000,12,44,12,2.50000000,0.37379978,Monitor
+New York,Office Supplies,Binders,30101.71200000,6774.13380000,97,416,112,4.33928571,0.22504148,Monitor
+New York,Technology,Phones,24660.60000000,6797.18070000,58,229,62,4.04838710,0.27562917,Monitor
+Washington,Technology,Copiers,4783.93000000,7259.96880000,3,7,3,5.00000000,1.51757421,Monitor
+California,Technology,Accessories,28623.00000000,7508.34670000,79,364,86,4.15116279,0.26231865,Monitor
+New York,Technology,Machines,20970.18000000,7773.11180000,8,45,8,3.62500000,0.37067454,Monitor
+California,Office Supplies,Binders,34219.03200000,8118.89110000,148,698,175,3.72000000,0.23726244,Monitor
+Indiana,Technology,Copiers,499.95000000,8399.97600000,1,5,1,7.00000000,16.80163216,Monitor
+Michigan,Office Supplies,Binders,11728.17000000,8603.07980000,19,104,24,3.87500000,0.73353983,Monitor

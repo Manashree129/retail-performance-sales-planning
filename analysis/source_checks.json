@@ -1,0 +1,17 @@
+{
+  "rows": 5901,
+  "distinct_orders": 3003,
+  "customers": 773,
+  "sales": 1565804.3232,
+  "profit": 175262.1059,
+  "margin": 0.11193103972392966,
+  "states_and_dc": 49,
+  "loss_locations": 10,
+  "avg_line_delivery_days": 3.9269615319437383,
+  "negative_delivery_days": 0,
+  "returns_flag_1_rows": 287,
+  "returns_missing_or_error_rows": 5614,
+  "order_ids_multiple_order_dates": 1,
+  "start": "2019-01-01",
+  "end": "2020-12-31"
+}
